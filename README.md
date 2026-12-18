@@ -20,7 +20,6 @@ Passionate about technology, automation, and software development.
 ![Spring](https://img.shields.io/badge/Spring-181818?style=flat-square&logo=spring&logoColor=6DB33F)
 ![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Lua](https://img.shields.io/badge/Lua-181818?style=flat-square&logo=lua&logoColor=8080FF)
 
 ### 🛠️ Tools & Environment
 
